@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(to bottom, #2a1b6b, #5c44a2);
+    position: relative;
+}
+
+.estrelas {
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image:
+        radial-gradient(1px 1px at 25% 15%, #ffff, transparent),
+        radial-gradient(3px 3px at 76% 20%, #ffff, transparent),
+        radial-gradient(2px 2px at 30% 50%, #ffff, transparent),
+        radial-gradient(2px 2px at 70% 77%, #ffff, transparent),
+        radial-gradient(1px 1px at 44% 80%, #ffff, transparent),
+        radial-gradient(3px 3px at 64% 48%, #ffff, transparent),
+        radial-gradient(2px 2px at 10% 30%, #ffff, transparent),
+        radial-gradient(2px 2px at 20% 20%, #ffff, transparent),
+        radial-gradient(5px 5px at 80% 10%, #ffff, transparent),
+        radial-gradient(3px 3px at 64% 48%, #ffff, transparent),
+        radial-gradient(2px 2px at 40% 30%, #ffff, transparent),
+        radial-gradient(2px 2px at 10% 60%, #ffff, transparent);
+
+}
+
+.formulario {
+    width: 400px;
+    background-color: rgb(255, 255, 255, 0.15);
+    border: 1px solid rgb(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    color: #fff;
+    border-radius: 16px;
+    padding: 35px;
+}
+
+.formulario h1 {
+    font-size: 28px;
+    text-align: center;
+    margin: 30px;
+    font-weight: 600;
+}
+
+.caixa-formulario {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.caixa-formulario input {
+    width: 100%;
+    height: 50px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    color: #fff;
+    background-color: rgb(255, 255, 255, 0.1);
+    font-size: 16px;
+    padding: 0 20px;
+}
+
+.caixa-formulario input::placeholder {
+    color: rgb(255, 255, 255, 0.7);
+}
+
+.caixa-formulario i {
+    position: absolute;
+    right: 20px;
+    font-size: 20px;
+    top: 25%;
+}
+
+.caixa-lembrar-esqueci {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+.caixa-lembrar-esqueci label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.caixa-lembrar-esqueci {
+    accent-color: rgb(127, 12, 215);
+}
+
+.caixa-lembrar-esqueci a {
+    text-decoration: none;
+    color: white;
+}
+
+.caixa-lembrar-esqueci a:hover {
+    text-decoration: underline;
+}
+
+
+.link-registro {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.link-registro a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.link-registro a:hover {
+    text-decoration: underline;
+}
+
+
+.button {
+  height: 50px;
+  width: 200px;
+  position: relative;
+  background-color: transparent;
+  cursor: pointer;
+  border: 2px solid #ffffff;
+  overflow: hidden;
+  border-radius: 30px;
+  color: rgb(255, 255, 255, 0.9);
+  transition: all 0.5s ease-in-out;
+  display: block;
+  margin: 0 auto;
+}
+
+.btn-txt {
+  z-index: 1;
+  font-weight: 800;
+  letter-spacing: 4px;
+  
+}
+
+.type1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  transition: all 0.5s ease-in-out;
+  background-color: #2a1b6b;
+  border-radius: 30px;
+  visibility: hidden;
+  height: 10px;
+  width: 10px;
+  z-index: -1;
+  
+}
+
+.button:hover {
+  box-shadow: 1px 1px 200px #2a1b6b;
+  color: #fff;
+  border: none;
+  
+}
+
+.type1:hover::after {
+  visibility: visible;
+  transform: scale(100) translateX(2px);
+  
+}
